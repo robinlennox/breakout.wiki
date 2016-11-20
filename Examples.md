@@ -1,4 +1,3 @@
-#Examples
 ##Find paths to breakout to the internet
 ```sh
 sudo python breakout.py
