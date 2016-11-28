@@ -25,7 +25,7 @@ wget https://raw.githubusercontent.com/robinlennox/breakout/master/lib/setup/ins
 ### Autorun on client
 If you want breakout to autorun, set the command you use to create the tunnel to crontab. An example command is below:
 ```sh
-echo "*/1 * * * * root python /opt/breakout/breakout.py -c 1.2.3.4 -p breakout -n tunnel.mywebsite.com -t > /dev/null 2>&1" | sudo tee -a /etc/crontab
+echo "*/1 * * * * root screen -dm -S \"breakout\" sh -c \"python /opt/breakout/breakout.py -c 1.2.3.4 -p breakout -n tunnel.mywebsite.com -t > /dev/null 2>&1\"" | sudo tee -a /etc/crontab
 ```
 
 ### Setting up DNS Tunnel
