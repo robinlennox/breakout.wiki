@@ -3,6 +3,8 @@ If you are using the Raspberry Pi, you will get visual feedback from the on boar
 | Red LED  | Green LED | Status                                      |
 | :---     | :---      | :---                                        |
 | Solid    | Off       | No Reverse Tunnel, No WiFi Connected        |
+| Off      | Off       | Tunnel Created, No WiFi Connected           |
 | Flashing | Off       | Reverse Tunnel connected, No WiFi Connected |
 | Solid    | Solid     | No Reverse Tunnel, WiFi Connected           |
+| Off      | Solid     | Tunnel Created, WiFi Connected              |      
 | Flashing | Solid     | Reverse Tunnel connected, WiFi Connected    |
