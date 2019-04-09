@@ -4,7 +4,7 @@ Breakout is installed by running the following commands in your terminal.
 ### On Server
 
 ```sh
-sudo bash -c "$(wget https://raw.githubusercontent.com/robinlennox/breakout/master/lib/setup/install_server.sh -O -)"
+sudo bash -c "$(wget https://raw.githubusercontent.com/robinlennox/breakout/master/setup/install_server.sh -O -)"
 ```
 
 ### On Client
