@@ -9,7 +9,7 @@ sudo bash -c "$(wget https://raw.githubusercontent.com/robinlennox/breakout/mast
 
 ### On Client
 ```sh
-sudo docker run --net="host" --privileged=true -h breakout --name breakout -itd robinlennox/breakout
+sudo docker run --net="host" --privileged=true -h breakout --name breakout -itd robinlennox/docker_breakout
 sudo docker exec -i -t breakout /bin/sh
 ```
 
